@@ -1,0 +1,60 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'title' => 'MCP',
+    'subtitle' => 'Подключите ИИ-ассистентов к пространству.',
+    'copy' => 'Копировать',
+    'name_label' => 'Имя',
+    'url_label' => 'URL сервера',
+    'config_label' => 'Config',
+    'connect_app' => 'Подключить приложение',
+    'connected_description' => 'Ассистенты, в которые вы вошли. Отключите те, которыми больше не пользуетесь.',
+    'connected_empty_title' => 'Нет подключённых приложений',
+    'connected_empty' => 'Подключите Claude, ChatGPT или другое приложение, чтобы увидеть его здесь.',
+    'disconnect' => 'Отключить',
+    'disconnect_title' => 'Отключить приложение',
+    'disconnect_confirm' => 'Это выйдет из аккаунта ZanivaPost в приложении. Нужно будет подключиться снова, чтобы снова использовать MCP.',
+    'disconnected' => 'Приложение отключено.',
+    'copied' => 'Скопировано',
+    'last_used' => 'Последнее использование',
+    'never' => 'Никогда',
+    'connector_name' => 'ZanivaPost',
+
+    'authorize' => [
+        'page_title' => 'Авторизация приложения - ZanivaPost',
+        'app_title' => 'Авторизация MCP',
+        'heading' => 'Авторизовать :client',
+        'intro' => 'Это приложение сможет:',
+        'intro_capability' => 'Использовать доступные функции MCP.',
+        'logged_in_as' => 'Вы вошли как:',
+        'workspace' => 'Пространство:',
+        'workspace_scope' => 'Это подключение получит доступ только к выбранному пространству.',
+        'permissions' => 'Разрешения:',
+        'cancel' => 'Отмена',
+        'approve' => 'Разрешить',
+        'approving' => 'Авторизация...',
+        'select_workspace' => 'Выберите пространство',
+        'search_workspace' => 'Поиск пространств...',
+        'no_workspace_found' => 'Пространство не найдено',
+        'scope_mcp_use' => 'Использовать сервер MCP',
+        'error_page_title' => 'Ошибка авторизации - ZanivaPost',
+        'error_title' => 'Не удалось подключиться',
+        'error_body' => 'Этот запрос авторизации недействителен или истек. Закройте окно и повторите подключение из клиента MCP.',
+        'error_code' => 'Ошибка: :error',
+    ],
+
+    'dialog' => [
+        'title' => 'Подключите ZanivaPost к :client',
+        'description' => 'Это займёт около минуты. Страница обновится, как только вы подключитесь.',
+        'open' => 'Открыть :client',
+        'steps' => [
+            'open' => 'Откройте ZanivaPost в :client и нажмите «Подключить»',
+            'login' => 'Войдите в ZanivaPost и выберите workspace',
+            'add_chatgpt' => 'Включите Developer mode в ChatGPT, создайте коннектор и вставьте эти значения. Адрес вашего ZanivaPost должен быть доступен для ChatGPT по публичному HTTPS.',
+            'add_claude' => 'Добавьте свой коннектор в Claude и вставьте эти значения. Адрес вашего ZanivaPost должен быть доступен для Claude по публичному HTTPS.',
+        ],
+        'waiting' => 'Ждём подключения вашего ИИ…',
+    ],
+];
